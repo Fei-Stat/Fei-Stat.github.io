@@ -34,7 +34,7 @@
   .links { display: flex; gap: 20px; align-items: center; font-size: 14px; }
   .links a { color: var(--muted); }
   .links a:hover { color: var(--text); text-decoration: none; }
-  @media (max-width: 640px) { .links a { display: none; } }
+  @media (max-width: 640px) { .links a:not(.keep) { display: none; } }
 
   main { max-width: 880px; margin: 0 auto; padding: 0 20px 80px; }
   section { padding: 44px 0 8px; }
@@ -105,6 +105,7 @@
     <a class="brand" href="#">FEI WANG</a>
     <div class="links">
       <a href="#about">About</a>
+      <a class="keep" href="research.html">Research</a>
       <a href="#news">News</a>
       <a href="#papers">Working Papers</a>
       <a href="#honors">Honors</a>
@@ -159,9 +160,8 @@
   <section>
     <h2>Research Interests</h2>
     <ul class="interests">
-      <li>High-dimensional Statistics</li>
-      <li>Statistical Machine Learning</li>
-      <li>Deep Representation Learning</li>
+      <li>High-dimensional graphical models and causal structure learning</li>
+      <li>Robust inference under batch effects and nuisance variation</li>
     </ul>
   </section>
 
@@ -216,7 +216,7 @@
 </main>
 
 <footer>
-  © <span id="yr"></span> FEI WANG · Last updated Nov 2026
+  © <span id="yr"></span> FEI WANG · Last updated Dec 2026
 </footer>
 
 <script>
